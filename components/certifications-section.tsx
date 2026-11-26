@@ -7,16 +7,6 @@ import { Award, Trophy, Star, CheckCircle } from "lucide-react"
 
 const certifications = [
   {
-    id: 1,
-    title: "Unity Junior Programmer",
-    issuer: "Unity Technologies",
-    description: "Validates skills and competencies to be a proficient junior programmer writing scripts in C# to create interactive experiences with the Unity Editor.",
-    year: "2024",
-    rarity: "epic",
-    imageUrl: "/badges/junior-programmer.png",
-    credentialUrl: "https://www.credly.com/badges/43f10be5-8e51-4b68-b38a-b6771cf5f3c7/linked_in_profile",
-  },
-  {
     id: 2,
     title: "Unity Creative Core",
     issuer: "Unity Technologies",
