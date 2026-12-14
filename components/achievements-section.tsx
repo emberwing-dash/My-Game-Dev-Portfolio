@@ -107,6 +107,7 @@ const achievements: Achievement[] = [
     youtubeUrl: "https://youtu.be/fGSk9ddzr-E?si=8ZEqt7hllYSjpvQ4",
     certificateUrl: "https://drive.google.com/file/d/1BgeIP3JHaZq_4XyQ6QLZnhOoP7d2QGn7/view?usp=sharing",
     team: [rishav],
+    imageUrl: "/gamejams/fly_dungeon.jpg",
     rarity: "rare",
   },
   {
@@ -170,6 +171,29 @@ const achievements: Achievement[] = [
     team: [rishav],
     imageUrl: "/gamejams/deadline.png",
     rarity: "rare",
+  },
+  {
+    id: "g6",
+    title: "Jamference: AI Game Jam Hack 5",
+    reward: "2nd Place (Xorin Category) with $30 Gift Card",
+    description: "Vista",
+    category: "gamejam",
+    gameUrl: "https://phoenixriderdev.itch.io/vista",
+    youtubeUrl: "https://www.youtube.com/watch?v=SUxPHENdi1E",
+    team: [rishav],
+    imageUrl: "/gamejams/vista.png",
+    rarity: "epic",
+  },
+  {
+    id: "g7",
+    title: "Scratch Game Jam #24",
+    reward: "1st Place with MoDeck Game Console",
+    description: "Glaive Rush",
+    category: "gamejam",
+    gameUrl: "https://aogeijutsuka.itch.io/glaive-rush",
+    team: [rishav],
+    imageUrl: "/gamejams/glaive_rush.png",
+    rarity: "legendary",
   },
 ]
 
@@ -440,9 +464,9 @@ export function AchievementsSection() {
         {/* Stats summary */}
         <div className={`mt-16 flex flex-wrap justify-center gap-8 transition-all duration-700 delay-500 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
           {[
-            { value: "10", label: "Wins" },
+            { value: "12", label: "Wins" },
             { value: "4", label: "Categories Completed" },
-            { value: "48.5k+", label: "Prize Pool Won (INR) + $280" },
+            { value: "48.5k+", label: "Prize Pool Won (INR) + $310" },
           ].map((stat, i) => (
             <div key={i} className="text-center">
               <div className="flex items-center justify-center gap-2 text-3xl font-bold text-foreground">
